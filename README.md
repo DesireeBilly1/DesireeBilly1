@@ -53,13 +53,14 @@ My teaching and language background supports careful instruction-following, lang
 
 ## Selected Portfolio Projects
 
-My portfolio includes independent exercises using illustrative or synthetic data. These are learning demonstrations, not claims of paid client projects.
+My portfolio includes practical annotation and evaluation demonstrations. Where examples are fictional or synthetic, that is stated in the project documentation. These projects are not presented as paid client assignments.
 
 - [AI Response Evaluation](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/ai-response-evaluation.md)
 - [Sentiment Analysis](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/sentiment-analysis.md)
 - [Data Quality Checks](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/data-quality-checks.md)
 - [Search Relevance Evaluation](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/search-relevance-evaluation.md)
 - [Intent Classification & Entity Extraction](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/intent-classification-entity-extraction.md)
+- [Customer Message Intent Annotation](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/customer-message-intent-annotation.md)
 - [Linguistic Quality Review](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/linguistic-quality-review.md)
 
 **Full portfolio:** [AI Annotation Portfolio](https://github.com/DesireeBilly1/ai-annotation-portfolio)
