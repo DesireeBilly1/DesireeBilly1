@@ -1,33 +1,59 @@
 # Desiree Billy Udo-Inyang
 ### AI Data & Language Specialist
 
-AI Data Annotation · AI Response Evaluation · Search Relevance · Linguistic Quality Assurance
+AI Data Annotation · AI Response Evaluation · Search Relevance · Linguistic Quality Assurance · Prompt Engineering
 
-I am an English language professional with a B.Sc. in Biochemistry and over six years of teaching experience. I am building practical expertise in AI data annotation, language evaluation, search relevance and data quality.
+I am an English language professional with a B.Sc. in Biochemistry and over six years of teaching experience. I bring experience in online data-task platforms alongside training and practical work in AI data annotation, prompt engineering, language evaluation, search relevance and data quality.
 
-My background in English teaching, language assessment and online task platforms has strengthened my ability to interpret instructions, assess language, apply classification criteria and communicate clear, evidence-based decisions.
+My teaching and language background supports careful instruction-following, language assessment, consistent classification and clear, evidence-based decisions.
 
 ## Core Skills
 
 - Text classification and intent annotation
-- Sentiment analysis
-- AI response evaluation
-- Search relevance assessment
-- Entity identification and extraction
+- Sentiment analysis and entity identification
+- AI response evaluation and prompt evaluation
+- Search relevance and search engine comparison
 - Annotation quality checks and guideline interpretation
-- English language and linguistic quality review
+- Linguistic quality review and transcription principles
+- Identifying inaccurate, irrelevant or unsafe AI outputs
+
+## Relevant AI & Data Experience
+
+### Data Annotation & Online Data Tasks
+**OneForma · Clickworker · UHRS**
+
+- Completed online data tasks involving annotation and labelling.
+- Worked with task-specific instructions and classification criteria.
+- Performed text-based annotation and related data tasks, including transcription tasks.
+- Applied careful judgement to task decisions and quality requirements.
+
+### Prompt Engineering Intern
+**Excelerate Prompt Engineering Internship**
+
+- Completed structured prompt engineering training and practical assignments.
+- Developed prompt logs, reusable templates and an evaluation matrix.
+- Evaluated AI outputs for accuracy, clarity, completeness, relevance, hallucination and bias.
+- Practised identifying inaccurate, irrelevant and unsafe responses.
+- Worked on search engine comparison and a workflow validation blueprint.
+
+## Professional Teaching Experience
+
+- **Bizmates** — Online English Tutor | 2025–Present
+- **NativeCamp** — Online English Tutor | 2024–2025
+- **Beryl Brooks Premiere** — Online English Tutor | Mar 2023–Feb 2025
+- **Clitter House Schools** — English Teacher | 2020–2023
+- **Degees College** — English Teacher | 2019–2020
 
 ## Tools & Learning
 
 - Google Sheets
 - Label Studio — developing practical proficiency
 - Microsoft Word, PowerPoint and Google Docs
-- Generative AI coursework (Google and IBM)
-- Prompt engineering and AI evaluation training
+- Generative AI coursework — Google and IBM
 
 ## Selected Portfolio Projects
 
-My practical portfolio includes independent exercises using illustrative or synthetic data. These are learning demonstrations, not claims of paid client projects.
+My portfolio includes independent exercises using illustrative or synthetic data. These are learning demonstrations, not claims of paid client projects.
 
 - [AI Response Evaluation](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/ai-response-evaluation.md)
 - [Sentiment Analysis](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/sentiment-analysis.md)
@@ -37,14 +63,6 @@ My practical portfolio includes independent exercises using illustrative or synt
 - [Linguistic Quality Review](https://github.com/DesireeBilly1/ai-annotation-portfolio/blob/main/projects/linguistic-quality-review.md)
 
 **Full portfolio:** [AI Annotation Portfolio](https://github.com/DesireeBilly1/ai-annotation-portfolio)
-
-## Professional Experience
-
-- **Bizmates** — Online English Tutor | 2025–Present
-- **NativeCamp** — Online English Tutor | 2024–2025
-- **Beryl Brooks Premiere** — Online English Tutor | Mar 2023–Feb 2025
-- **Clitter House Schools** — English Teacher | 2020–2023
-- **Degees College** — English Teacher | 2019–2020
 
 ## Education & Certifications
 
